@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hema S – Portfolio</title>
+<meta name="claude:search" content="Simple personal portfolio of Hema S, a computer science student interested in security research and phishing detection. Lists about, projects, skills, education, certifications and contact details in one clean page, like a minimal resume website.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#FFFFFF; --ink:#1F2937; --muted:#6B7280; --line:#E5E7EB; --accent:#2563EB;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#111827;--ink:#F3F4F6;--muted:#9CA3AF;--line:#2D3748;--accent:#60A5FA;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#111827;--ink:#F3F4F6;--muted:#9CA3AF;--line:#2D3748;--accent:#60A5FA;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 22px 40px}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1{font-size:2.2rem;line-height:1.2;margin:0 0 6px}
+.role{color:var(--muted);margin:0 0 18px;font-size:1.1rem}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0}
+section{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+h2{font-size:1.15rem;margin:0 0 16px}
+h3{font-size:1rem;margin:0}
+.item{margin-bottom:22px}
+.meta{color:var(--muted);font-size:.93rem;margin:0 0 6px}
+ul{margin:6px 0 0;padding-left:1.2em}
+li{margin-bottom:4px}
+p{margin:0 0 12px}
+dl{margin:0}
+dt{font-weight:600;margin-top:12px}
+dd{margin:0;color:var(--muted)}
+#theme{display:block;margin:14px 16px 0 auto;background:none;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:5px 10px;font:inherit;font-size:.85rem;cursor:pointer}
+footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+.links span{overflow-wrap:anywhere}
+img,svg{max-width:100%}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  main{padding:28px 18px 32px}
+  h1{font-size:1.8rem}
+  .role{font-size:1rem}
+  .links{flex-direction:column;gap:2px}
+  section{margin-top:32px;padding-top:22px}
+}
+</style>
+</head>
+<body>
+<button id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+<main>
+  <header>
+    <h1>Hema S</h1>
+    <p class="role">Computer Science student interested in security research</p>
+    <p class="links">
+      <span>hema69029@gmail.com</span>
+      <span>+91 93454 14552</span>
+    </p>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>I’m a BE Computer Science student with hands-on experience in machine learning prototyping and full stack web development. I built an AI/ML phishing detection system and won Second Prize for the research at the ACME Technical Event.</p>
+    <p>I want to grow into a Security Research Engineer by learning how AI-powered systems and applications break, and building detections that stop them.</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <h3>Phishing Detection using AI &amp; ML</h3>
+      <p class="meta">Ideathon, college level</p>
+      <ul>
+        <li>Designed a solution to identify phishing attacks using feature extraction and classification algorithms.</li>
+        <li>Analyzed threat patterns and attack vectors to improve detection accuracy.</li>
+        <li>Presented the findings at Renaissance 2K25.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <h3>Book Rental Management System</h3>
+      <p class="meta">Python, Django, HTML, CSS, XAMPP</p>
+      <ul>
+        <li>Built a web-based system for renting books online.</li>
+        <li>Added an admin page to manage book inventory and rentals, with role-based access.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Achievements</h2>
+    <ul>
+      <li>Second Prize, paper presentation on phishing detection, ACME Technical Event</li>
+      <li>Smart India Hackathon 2025, college level finalist</li>
+      <li>Presented phishing detection research at Renaissance 2K25</li>
+      <li>ISTE Club: led knowledge-sharing sessions on technical topics</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <dl>
+      <dt>Languages</dt><dd>Python, Java, C, C++</dd>
+      <dt>Security and AI</dt><dd>Phishing detection, threat pattern analysis, feature extraction, classification, ML prototyping</dd>
+      <dt>Web</dt><dd>Django, HTML, CSS, XAMPP, role-based access</dd>
+      <dt>Core concepts</dt><dd>Data structures (basic), OOP, programming fundamentals</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <h3>BE, Computer Science and Engineering</h3>
+      <p class="meta">Kongu Engineering College. CGPA 7.89 (up to 4th semester)</p>
+    </div>
+    <div class="item">
+      <h3>HSC</h3>
+      <p class="meta">Vikas Vidyalaya Matriculation Higher Secondary School. 86.16%</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Training and certifications</h2>
+    <ul>
+      <li>Full Stack Development in Java, Litz Tech (7 days)</li>
+      <li>Data Structures in Java</li>
+      <li>C++ Course Completion, Infosys</li>
+      <li>Introduction to C, SoloLearn</li>
+      <li>Database Management System (Part 1), Infosys</li>
+    </ul>
+  </section>
+
+  <footer>© <span id="yr">2026</span> Hema S</footer>
+</main>
+<script>
+(function(){
+  var root=document.documentElement;
+  document.getElementById('theme').addEventListener('click',function(){
+    var t=root.getAttribute('data-theme');
+    var dark=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
